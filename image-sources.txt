@@ -1,6 +1,6 @@
 # Image sources
 
-All images are illustrative stand-ins for fictional concept brands. Downloaded from Unsplash CDN under https://unsplash.com/license. No depicted venue, person, product or property is represented as a client or owned asset.
+All images are illustrative stand-ins for fictional concept brands. Initial images downloaded from Unsplash CDN under https://unsplash.com/license. No depicted venue, person, product or property is represented as a client or owned asset.
 
 - restaurant.jpg: https://images.unsplash.com/photo-1517248135467-4c7edcad34c4
 - dish.jpg: https://images.unsplash.com/photo-1414235077428-338989a2e8c0
@@ -14,3 +14,17 @@ All images are illustrative stand-ins for fictional concept brands. Downloaded f
 - home1.jpg: https://images.unsplash.com/photo-1600596542815-ffad4c1539a9
 - home2.jpg: https://images.unsplash.com/photo-1600210492486-724fe5c67fb0
 - home3.jpg: https://images.unsplash.com/photo-1600607687939-ce8a6c25118c
+## Product showcase additions — 2026-12-01
+
+Pexels images are used under https://www.pexels.com/license/ (free website use and adaptation; no endorsement implied). Unsplash image under https://unsplash.com/license. Photography is illustrative and does not certify grades, dimensions, formulations or commercial affiliation. Written descriptions are original concept copy.
+
+| Local asset | Photographer | Source / verified license on photo page | Placement |
+|---|---|---|---|
+| forge/images/steel-plate.jpg | Willians Huerta | https://www.pexels.com/photo/industrial-warehouse-with-stacked-metal-sheets-36397989/ | Plate-family material reference |
+| forge/images/steel-tubes.jpg | Zoshua Colah | https://unsplash.com/photos/various-metal-pipes-and-tubes-stacked-together-Lew_uz-UnRs | Hollow-section material reference |
+| forge/images/steel-beam.jpg | Michael Orshan | https://www.pexels.com/photo/abstract-close-up-of-steel-i-beams-36003962/ | Structural section material reference |
+| petal/images/haircare.jpg | cottonbro studio | https://www.pexels.com/photo/brown-bottles-with-white-label-7428099/ | Wash-day care collection |
+| petal/images/hair-mask.jpg | cottonbro studio | https://www.pexels.com/photo/photo-of-a-hair-mask-bottle-on-a-rock-7428102/ | Treatment concept |
+| petal/images/hair-oil.jpg | cottonbro studio | https://www.pexels.com/photo/natural-hair-oil-7449892/ | Finishing-care concept |
+
+Stock-photo labels are retained. No product-brand endorsement or ownership is asserted. FORGE's exact profile drawings and sample specifications remain separate from its material-family reference photos.
